@@ -45,8 +45,8 @@ No additional installations required for any script.
 ### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/HARDIK-WEB-OSS/oss-audit.git
-cd oss-audit
+git clone https://github.com/nikunj2234/oss-audit-24BSA10037
+cd oss-audit-24BSA10037
 ```
 
 ### Step 2 — Make all scripts executable
